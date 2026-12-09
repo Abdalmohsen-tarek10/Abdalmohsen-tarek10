@@ -1,4 +1,12 @@
-\<div align="center">
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hello+Abdelmohsen!;Welcome+To+My+Profile!" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Abdalmohsen-tarek10&style=for-the-badge&color=blue" />
+
+</div>\<div align="center">
 
 # 👋 Hi, I'm Abdelmohsen Tarek
 
